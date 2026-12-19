@@ -153,7 +153,7 @@ What the author did by hand, and when:
 | 2026-12-19 | Transferred the repository from `fps4` to `themaestro-dev`. | yes |
 | 2026-12-19 | Ran the organisation's rules over it, and checked them: 25 hold, 0 fail, 0 cannot be told. For this repository that set secret scanning with push protection, the ruleset on `main` (changes only by pull request) and approval for an outside contributor's fork; the rest held already. | yes |
 | still to do | Gave Cloudflare's GitHub connection this repository in the new organisation, and pointed the site's project at it. Until then the site may not build from the new address; [`site/README.md`](site/README.md) says what to check. | not yet |
-| still to do | Once the list's deploy role exists in the cloud account, set its trust policy's subject to the one in [`list/README.md`](list/README.md#deploy-role-trust-policy). Nothing running depends on it before then. | not yet |
+| still to do | Once the list's deploy role exists in the cloud account, set its trust policy's subject to the exact one in [`list/README.md`](list/README.md#deploy-role-trust-policy): `repo:themaestro-dev@370255631/themaestro@1487583420:ref:refs/heads/main`, matched whole, with no wildcard. Nothing running depends on it before then. | not yet |
 
 ## Licence and copyright
 
